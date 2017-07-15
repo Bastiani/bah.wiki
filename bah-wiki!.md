@@ -7,8 +7,8 @@
     * Aside
     * Sidebar
     * SidebarItem
-* Checkbox (not yet implemented)
-* Radio (not yet implemented)
+* Checkbox (_not yet implemented_)
+* Radio (_not yet implemented_)
 * Button
 * Input
 * InputRedux
