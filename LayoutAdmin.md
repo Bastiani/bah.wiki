@@ -1,5 +1,6 @@
 ### LayoutAdmin
 ![LayoutAdmin](http://i.imgur.com/3D4jmEu.png)
+Example with react-router-dom
 ```JSX
       <div>
         <ThemeProvider theme={theme}>
