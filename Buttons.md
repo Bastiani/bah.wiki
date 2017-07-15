@@ -37,3 +37,10 @@
     * warning
     * danger
     * inverse
+
+* Size attributes:
+    * small
+    * large
+    * xlarge
+
+Align: **inline**
