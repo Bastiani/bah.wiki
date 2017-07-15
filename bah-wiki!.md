@@ -1,5 +1,5 @@
 ### List of components
-* LayoutAdmin
+* [LayoutAdmin](https://github.com/Bastiani/bah/wiki/LayoutAdmin)
 * Header
 * Nav
 * Article
