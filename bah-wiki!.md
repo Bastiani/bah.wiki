@@ -1,15 +1,15 @@
 ### List of components
 * [LayoutAdmin](https://github.com/Bastiani/bah/wiki/LayoutAdmin)
-* Header
-* Nav
-* Article
-* Footer
-* Aside
+    * Header
+    * Nav
+    * Article
+    * Footer
+    * Aside
+    * Sidebar
+    * SidebarItem
 * Checkbox
 * Radio
 * Button
-* Sidebar
-* SidebarItem
 * Input
 * InputRedux
 * Tab
