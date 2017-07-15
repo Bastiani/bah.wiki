@@ -15,8 +15,8 @@
 * [Form](https://github.com/Bastiani/bah/wiki/Form,-FormFields,-Input,-InputRedux)
 * [FormFields](https://github.com/Bastiani/bah/wiki/Form,-FormFields,-Input,-InputRedux)
 * [Tab](https://github.com/Bastiani/bah/wiki/Tabs)
-* Table
-* TableHeader
-* TableRow
-* TableCol
+* [Table](https://github.com/Bastiani/bah/wiki/Table)
+* [TableHeader](https://github.com/Bastiani/bah/wiki/Table)
+* [TableRow](https://github.com/Bastiani/bah/wiki/Table)
+* [TableCol](https://github.com/Bastiani/bah/wiki/Table)
 * Paginate
