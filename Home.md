@@ -19,4 +19,4 @@
 * [TableHeader](https://github.com/Bastiani/bah/wiki/Table)
 * [TableRow](https://github.com/Bastiani/bah/wiki/Table)
 * [TableCol](https://github.com/Bastiani/bah/wiki/Table)
-* Paginate
+* [Paginate](https://github.com/Bastiani/bah/wiki/Paginate)
