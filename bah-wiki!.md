@@ -9,7 +9,7 @@
     * SidebarItem
 * Checkbox (_not yet implemented_)
 * Radio (_not yet implemented_)
-* Button
+* [Buttons](https://github.com/Bastiani/bah/wiki/Buttons)
 * Input
 * InputRedux
 * Tab
