@@ -14,7 +14,7 @@
 * [InputRedux](https://github.com/Bastiani/bah/wiki/Form,-FormFields,-Input,-InputRedux)
 * [Form](https://github.com/Bastiani/bah/wiki/Form,-FormFields,-Input,-InputRedux)
 * [FormFields](https://github.com/Bastiani/bah/wiki/Form,-FormFields,-Input,-InputRedux)
-* Tab
+* [Tab](https://github.com/Bastiani/bah/wiki/Tabs)
 * Table
 * TableHeader
 * TableRow
