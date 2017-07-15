@@ -39,3 +39,4 @@ Example with react-router-dom
         </ThemeProvider>
       </div>
 ```
+The ```<Nav>``` component receive props for collapse **bahHidden** ```<Nav bahHidden>```
