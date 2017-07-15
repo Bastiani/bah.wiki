@@ -1,5 +1,4 @@
-# bah wiki!
-## List of components
+### List of components
 * LayoutAdmin
 * Header
 * Nav
