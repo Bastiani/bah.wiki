@@ -7,8 +7,8 @@
     * Aside
     * Sidebar
     * SidebarItem
-* Checkbox (_not yet implemented_)
-* Radio (_not yet implemented_)
+* [Checkbox](https://github.com/Bastiani/bah/wiki/Radio-and-Checkbox)
+* [Radio](https://github.com/Bastiani/bah/wiki/Radio-and-Checkbox)
 * [Buttons](https://github.com/Bastiani/bah/wiki/Buttons)
 * [Input](https://github.com/Bastiani/bah/wiki/Form,-FormFields,-Input,-InputRedux)
 * [InputRedux](https://github.com/Bastiani/bah/wiki/Form,-FormFields,-Input,-InputRedux)
