@@ -1,3 +1,5 @@
+## For use any component, theme provider is required.
+
 ### List of components
 * [LayoutAdmin](https://github.com/Bastiani/bah/wiki/LayoutAdmin)
     * Header
