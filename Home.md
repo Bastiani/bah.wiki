@@ -1,7 +1,7 @@
 ## For use any component, theme provider is required.
 ```JSX
 import { ThemeProvider, injectGlobal } from 'styled-components';
-import theme from '../bah/src/theme';
+import theme from '@rafacdb/bah/src/node_modules/theme';
 ```
 Example of usage:
 ```JSX
@@ -9,8 +9,8 @@ import React, { Component } from 'react';
 import { ThemeProvider, injectGlobal } from 'styled-components';
 import { Link, Route } from 'react-router-dom';
 import 'font-awesome/css/font-awesome.min.css';
-import theme from '../bah/src/theme';
-import { LayoutAdmin, Header, Nav, Article, Footer, Sidebar, SidebarItem } from '../bah/src';
+import theme from '@rafacdb/bah/src/node_modules/theme';
+import { LayoutAdmin, Header, Nav, Article, Footer, Sidebar, SidebarItem } from '@rafacdb/bah';
 
 import Page from '../page/page';
 import Dashboard from '../dashboard/dashboard';
