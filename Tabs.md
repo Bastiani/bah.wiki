@@ -33,7 +33,7 @@ const tabs = [
 ```
 **Integrated with Redux**
 ```JSX
-import { selectTab, showTabs } from '../bah/src/tabActions';
+import { selectTab, showTabs } from '@rafacdb/bah/lib/tabActions';
 ```
 _**Actions**_:
 ```JSX
@@ -44,7 +44,7 @@ selectTab('lista')
 ```JSX
 import { combineReducers } from 'redux';
 
-import TabReducer from '../bah/src/tabReducer';
+import TabReducer from '@rafacdb/bah/lib/tabReducer';
 
 const rootReducer = combineReducers({
   tab: TabReducer,
